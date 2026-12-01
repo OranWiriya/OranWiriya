@@ -1,7 +1,7 @@
 Hi 👋 My name is Oran Wiriya
 ============================
 
-Software Engineer, Front-end developer, Part-time architect
+Software Engineer, Front-end developer, Designer
 ----------------------------------
 
 *   🌍  I'm based in Bangkok, Thailand
